@@ -1,0 +1,293 @@
+.checkoutContainer {
+  min-height: 100vh;
+  background: 
+    linear-gradient(180deg, rgba(255, 255, 255, 0.92), rgba(242, 248, 251, 0.96)),
+    repeating-linear-gradient(
+      90deg,
+      rgba(17, 94, 129, 0.05) 0,
+      rgba(17, 94, 129, 0.05) 1px,
+      transparent 1px,
+      transparent 72px
+    );
+  color: #06264c;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.checkoutCard {
+  width: 100%;
+  max-width: 500px;
+  background: #ffffff;
+  border: 1px solid rgba(210, 223, 233, 0.8);
+  border-radius: 24px;
+  padding: 40px;
+  box-shadow: 0 20px 50px rgba(9, 48, 82, 0.05);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  animation: slideUp 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes slideUp {
+  from { transform: translateY(20px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+/* Success Elements */
+.successPulseWrapper {
+  position: relative;
+  width: 80px;
+  height: 80px;
+  margin-bottom: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.successPulseRing {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background: rgba(34, 185, 90, 0.15);
+  animation: pulseRing 2s cubic-bezier(0.215, 0.61, 0.355, 1) infinite;
+}
+
+.successIcon {
+  position: relative;
+  width: 56px;
+  height: 56px;
+  background: #22b95a;
+  color: #ffffff;
+  font-size: 24px;
+  font-weight: bold;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8px 20px rgba(34, 185, 90, 0.3);
+  animation: popIn 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+/* Error/Cancel Elements */
+.errorPulseWrapper {
+  position: relative;
+  width: 80px;
+  height: 80px;
+  margin-bottom: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.errorPulseRing {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background: rgba(220, 38, 38, 0.15);
+  animation: pulseRing 2s cubic-bezier(0.215, 0.61, 0.355, 1) infinite;
+}
+
+.errorIcon {
+  position: relative;
+  width: 56px;
+  height: 56px;
+  background: #dc2626;
+  color: #ffffff;
+  font-size: 24px;
+  font-weight: bold;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8px 20px rgba(220, 38, 38, 0.3);
+  animation: popIn 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+@keyframes pulseRing {
+  0% { transform: scale(0.95); opacity: 1; }
+  100% { transform: scale(1.3); opacity: 0; }
+}
+
+@keyframes popIn {
+  from { transform: scale(0.6); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+.title {
+  font-size: 24px;
+  font-weight: 900;
+  color: #073368;
+  margin: 0 0 8px;
+}
+
+.subtitle {
+  font-size: 14px;
+  line-height: 1.5;
+  color: #52667d;
+  margin: 0 0 28px;
+  max-width: 320px;
+}
+
+/* Receipt Card details */
+.receiptCard {
+  width: 100%;
+  background: #f8fafc;
+  border: 1px solid rgba(210, 223, 233, 0.6);
+  border-radius: 18px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-bottom: 32px;
+  box-shadow: 0 4px 15px rgba(9, 48, 82, 0.01);
+  text-align: left;
+}
+
+.receiptRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13.5px;
+  color: #52667d;
+}
+
+.receiptRow span {
+  font-weight: 600;
+}
+
+.receiptRow strong {
+  color: #082a50;
+  font-weight: 800;
+}
+
+.plateBadge {
+  font-family: monospace;
+  background: #fcd34d;
+  color: #000000;
+  font-weight: 900;
+  padding: 4px 10px;
+  border: 1.5px solid #000000;
+  border-radius: 6px;
+  font-size: 12px;
+  letter-spacing: 0.5px;
+}
+
+.greenText {
+  color: #22b95a !important;
+  font-weight: 900 !important;
+  font-size: 16px;
+}
+
+.dateList {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
+}
+
+.dateBadge {
+  background: #ebf3f8;
+  color: #0c4c7e;
+  font-size: 11px;
+  font-weight: 800;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+/* Action buttons */
+.buttonGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+}
+
+.primaryButton {
+  background: #082a50;
+  color: #ffffff;
+  border: none;
+  min-height: 48px;
+  width: 100%;
+  border-radius: 12px;
+  font-size: 14.5px;
+  font-weight: 900;
+  cursor: pointer;
+  box-shadow: 0 6px 16px rgba(8, 42, 80, 0.15);
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.primaryButton:hover {
+  background: #0f3d6b;
+  transform: translateY(-1px);
+}
+
+.secondaryButton {
+  background: #ffffff;
+  color: #475569;
+  border: 1px solid #cbd5e1;
+  min-height: 46px;
+  width: 100%;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.secondaryButton:hover {
+  background: #f8fafc;
+  color: #0f172a;
+}
+
+/* Loading state */
+.loadingPulse {
+  width: 48px;
+  height: 48px;
+  border: 4px solid rgba(37, 188, 232, 0.1);
+  border-left-color: #25bce8;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin-bottom: 24px;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* Responsive Rules */
+@media (max-width: 560px) {
+  .checkoutCard {
+    padding: 30px 20px;
+    border-radius: 20px;
+  }
+  
+  .title {
+    font-size: 20px;
+  }
+  
+  .receiptCard {
+    padding: 16px;
+    gap: 12px;
+  }
+  
+  .receiptRow {
+    font-size: 12.5px;
+  }
+}

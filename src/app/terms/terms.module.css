@@ -1,0 +1,88 @@
+.termsWrapper {
+  padding: 60px 0 100px;
+  width: min(860px, calc(100% - 48px));
+  margin: 0 auto;
+}
+
+.termsCard {
+  position: relative;
+  padding: 56px 48px;
+  border: 1px solid rgba(210, 223, 233, 0.8);
+  border-radius: 28px;
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 20px 60px rgba(9, 48, 82, 0.04);
+}
+
+.termsHeader {
+  margin-bottom: 40px;
+  border-bottom: 1px solid rgba(210, 223, 233, 0.6);
+  padding-bottom: 28px;
+}
+
+.termsTitle {
+  color: #082a50;
+  font-size: clamp(32px, 5vw, 44px);
+  line-height: 1.1;
+  font-weight: 950;
+  margin-bottom: 12px;
+  letter-spacing: -0.5px;
+}
+
+.termsMeta {
+  color: #617b96;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.termsSection {
+  margin-bottom: 32px;
+}
+
+.termsSectionHeading {
+  color: #082a50;
+  font-size: 19px;
+  font-weight: 850;
+  margin: 0 0 14px;
+  letter-spacing: -0.2px;
+}
+
+.termsText {
+  color: #475569;
+  font-size: 15px;
+  line-height: 1.7;
+  font-weight: 500;
+  margin: 0 0 18px;
+}
+
+.termsText:last-child {
+  margin-bottom: 0;
+}
+
+.termsText a {
+  color: #0d5e86;
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+.termsText a:hover {
+  color: #25bce8;
+}
+
+/* Responsive Overrides */
+@media (max-width: 760px) {
+  .termsWrapper {
+    width: min(100% - 32px, 860px);
+    padding: 40px 0 80px;
+  }
+  .termsCard {
+    padding: 36px 24px;
+    border-radius: 20px;
+  }
+}
+
+@media (max-width: 420px) {
+  .termsWrapper {
+    width: calc(100% - 24px);
+  }
+}
