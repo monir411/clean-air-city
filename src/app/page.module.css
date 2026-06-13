@@ -2,13 +2,11 @@
   min-height: 100vh;
   background:
     linear-gradient(180deg, rgba(255, 255, 255, 0.92), rgba(242, 248, 251, 0.96)),
-    repeating-linear-gradient(
-      90deg,
+    repeating-linear-gradient(90deg,
       rgba(17, 94, 129, 0.05) 0,
       rgba(17, 94, 129, 0.05) 1px,
       transparent 1px,
-      transparent 72px
-    );
+      transparent 72px);
   color: #06264c;
   font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
 }
@@ -142,13 +140,11 @@
   content: "";
   background:
     linear-gradient(120deg, transparent 0 58%, rgba(255, 255, 255, 0.1) 58% 59%, transparent 59%),
-    repeating-linear-gradient(
-      -18deg,
+    repeating-linear-gradient(-18deg,
       rgba(255, 255, 255, 0.08) 0,
       rgba(255, 255, 255, 0.08) 1px,
       transparent 1px,
-      transparent 28px
-    );
+      transparent 28px);
   opacity: 0.8;
   pointer-events: none;
 }
@@ -428,7 +424,7 @@
   box-shadow: 0 0 0 4px rgba(37, 188, 232, 0.15), inset 0 2px 4px rgba(9, 48, 82, 0.02);
 }
 
-.searchInput:focus + svg {
+.searchInput:focus+svg {
   color: #25bce8;
 }
 
@@ -562,6 +558,7 @@
     transform: scale(0.6);
     opacity: 1;
   }
+
   100% {
     transform: scale(1.8);
     opacity: 0;
@@ -765,13 +762,25 @@
 }
 
 @keyframes fadeIn {
-  from { opacity: 0; }
-  to { opacity: 1; }
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
 }
 
 @keyframes slideUp {
-  from { transform: translateY(30px); opacity: 0; }
-  to { transform: translateY(0); opacity: 1; }
+  from {
+    transform: translateY(30px);
+    opacity: 0;
+  }
+
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
 }
 
 .modalClose {
@@ -967,10 +976,13 @@
 }
 
 @keyframes borderPulse {
-  0%, 100% {
+
+  0%,
+  100% {
     stroke-opacity: 0.5;
     fill-opacity: 0.12;
   }
+
   50% {
     stroke-opacity: 0.9;
     fill-opacity: 0.22;
@@ -987,6 +999,7 @@
     transform: scale(0.5);
     opacity: 1;
   }
+
   100% {
     transform: scale(2.2);
     opacity: 0;
@@ -1048,6 +1061,7 @@
 }
 
 @media (hover: hover) and (pointer: fine) {
+
   .brand:hover,
   .nav a:hover {
     color: #0c789b;
@@ -1087,13 +1101,14 @@
     gap: 28px;
     padding: 24px;
   }
-  
+
   .modalHeader {
     padding: 30px 24px 20px;
   }
 }
 
 @media (max-width: 760px) {
+
   .headerInner,
   .heroWrap,
   .stats,
@@ -1153,24 +1168,24 @@
   .stats {
     grid-template-columns: 1fr;
   }
-  
+
   .dashboardControls {
     flex-direction: column;
     align-items: stretch;
     border-radius: 16px;
     padding: 10px;
   }
-  
+
   .searchWrapper {
     max-width: none;
   }
-  
+
   .filterTabs {
     overflow-x: auto;
     white-space: nowrap;
     padding: 2px;
   }
-  
+
   .filterTab {
     flex: 1;
     min-width: max-content;
@@ -1179,6 +1194,7 @@
 }
 
 @media (max-width: 420px) {
+
   .headerInner,
   .heroWrap,
   .stats,
@@ -1211,16 +1227,16 @@
   .title span {
     padding-inline: 8px;
   }
-  
+
   .modalOverlay {
     padding: 12px;
   }
-  
+
   .modalContent {
     border-radius: 20px;
     max-height: calc(100vh - 24px);
   }
-  
+
   .modalClose {
     top: 16px;
     right: 16px;
@@ -1422,8 +1438,13 @@
   border-radius: 1px;
 }
 
-.signalBar:nth-child(2) { height: 8px; }
-.signalBar:nth-child(3) { height: 10px; }
+.signalBar:nth-child(2) {
+  height: 8px;
+}
+
+.signalBar:nth-child(3) {
+  height: 10px;
+}
 
 .battery {
   width: 12px;
@@ -1450,12 +1471,12 @@
   background: #f8fafc;
   border-radius: 18px;
   overflow: hidden;
-  box-shadow: inset 0 2px 8px rgba(0,0,0,0.06);
+  box-shadow: inset 0 2px 8px rgba(0, 0, 0, 0.06);
 }
 
 .appHeader {
   min-height: 44px;
-  border-bottom: 1px solid rgba(0,0,0,0.05);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.05);
   background: #ffffff;
   display: flex;
   align-items: center;
@@ -1488,6 +1509,7 @@
     opacity: 0;
     transform: scale(0.96);
   }
+
   to {
     opacity: 1;
     transform: scale(1);
@@ -1521,7 +1543,7 @@
   letter-spacing: 0.8px;
   position: relative;
   width: 100%;
-  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
 }
 
 .plateSideBand {
@@ -1547,7 +1569,7 @@
   right: 6%;
   bottom: -6px;
   height: 12px;
-  background: rgba(0,0,0,0.06);
+  background: rgba(0, 0, 0, 0.06);
   filter: blur(4px);
   border-radius: 50%;
   z-index: -1;
@@ -1670,6 +1692,7 @@
     transform: scale(0.7);
     opacity: 1;
   }
+
   100% {
     transform: scale(1.6);
     opacity: 0;
@@ -1753,7 +1776,7 @@
     align-items: center;
     gap: 32px;
   }
-  
+
   .journeyLeft {
     display: flex;
     flex-direction: column;
@@ -1761,7 +1784,7 @@
     width: 100%;
     text-align: center;
   }
-  
+
   .journeySubtitle {
     margin-bottom: 24px;
     font-size: 16px;
@@ -1776,7 +1799,7 @@
     margin-bottom: 20px;
     overflow-x: auto;
     padding-bottom: 8px;
-    scrollbar-width: none; /* Hide scrollbars */
+    scrollbar-width: none;
   }
 
   .stepsList::-webkit-scrollbar {
@@ -1860,56 +1883,57 @@
     font-size: 16px;
     padding: 8px 8px 8px 24px;
   }
-  
+
   .plateSideBand {
     width: 16px;
     font-size: 6px;
     padding-bottom: 2px;
   }
-  
+
   .calDaysGrid {
     font-size: 8px;
     gap: 2px;
   }
-  
+
   .calDaysGrid span {
     height: 14px;
   }
-  
+
   .calMonth {
     font-size: 10px;
     margin-bottom: 4px;
   }
-  
+
   .chargeCalc {
     font-size: 10px;
     margin-top: 10px;
     padding-top: 8px;
   }
-  
+
   .successIcon {
     width: 36px;
     height: 36px;
     font-size: 16px;
   }
-  
+
   .successPulseWrapper {
     width: 50px;
     height: 50px;
     margin-bottom: 12px;
   }
-  
+
   .successHeading {
     font-size: 13px;
   }
-  
+
   .receiptDetails {
     padding: 8px 10px;
     font-size: 9px;
     margin-bottom: 12px;
   }
-  
-  .fakeButton, .fakeSuccessButton {
+
+  .fakeButton,
+  .fakeSuccessButton {
     min-height: 36px;
     font-size: 11px;
   }
@@ -2018,9 +2042,21 @@
 }
 
 @keyframes vibrate {
-  0%, 100% { transform: rotate(0); }
-  20%, 60% { transform: rotate(-8deg); }
-  40%, 80% { transform: rotate(8deg); }
+
+  0%,
+  100% {
+    transform: rotate(0);
+  }
+
+  20%,
+  60% {
+    transform: rotate(-8deg);
+  }
+
+  40%,
+  80% {
+    transform: rotate(8deg);
+  }
 }
 
 /* Amber (Under 60 seconds) */
@@ -2044,8 +2080,13 @@
 }
 
 @keyframes rotateHand {
-  0% { transform: rotate(0deg); }
-  100% { transform: rotate(360deg); }
+  0% {
+    transform: rotate(0deg);
+  }
+
+  100% {
+    transform: rotate(360deg);
+  }
 }
 
 /* Green (PCN Protection) */
@@ -2089,8 +2130,13 @@
 }
 
 @keyframes bouncePin {
-  0% { transform: translateY(0); }
-  100% { transform: translateY(-4px); }
+  0% {
+    transform: translateY(0);
+  }
+
+  100% {
+    transform: translateY(-4px);
+  }
 }
 
 /* Responsive Rules for Features Grid */
@@ -2106,7 +2152,7 @@
     grid-template-columns: 1fr;
     gap: 16px;
   }
-  
+
   .featuresSection {
     padding: 60px 0 80px;
   }
@@ -2264,6 +2310,7 @@
 
 /* Modal Responsiveness Overrides */
 @media (max-width: 640px) {
+
   .standardsRow,
   .worthKnowingGrid {
     grid-template-columns: 1fr;
@@ -2476,11 +2523,13 @@
   .footer {
     padding: 60px 0 30px;
   }
+
   .footerGrid {
     grid-template-columns: 1fr;
     gap: 32px;
     margin-bottom: 48px;
   }
+
   .footerBottom {
     flex-direction: column;
     align-items: flex-start;
@@ -2515,13 +2564,25 @@
 }
 
 @keyframes wizardFadeIn {
-  from { opacity: 0; }
-  to { opacity: 1; }
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
 }
 
 @keyframes wizardSlideUp {
-  from { transform: translateY(30px); opacity: 0; }
-  to { transform: translateY(0); opacity: 1; }
+  from {
+    transform: translateY(30px);
+    opacity: 0;
+  }
+
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
 }
 
 .wizardClose {
@@ -2658,8 +2719,13 @@
 }
 
 @keyframes spinnerFadeIn {
-  from { opacity: 0; }
-  to { opacity: 1; }
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
 }
 
 .spinner {
@@ -2672,7 +2738,9 @@
 }
 
 @keyframes spin {
-  to { transform: rotate(360deg); }
+  to {
+    transform: rotate(360deg);
+  }
 }
 
 .spinnerMessage {
@@ -2778,7 +2846,9 @@
   border-top: 1px dashed rgba(210, 223, 233, 0.6);
 }
 
-.wizardNextButton, .wizardBackButton, .wizardCloseButton {
+.wizardNextButton,
+.wizardBackButton,
+.wizardCloseButton {
   min-height: 48px;
   padding: 0 24px;
   border-radius: 12px;
@@ -3168,9 +3238,11 @@
   .wizardOverlay {
     padding: 12px;
   }
+
   .wizardCard {
     border-radius: 20px;
   }
+
   .wizardClose {
     top: 16px;
     right: 16px;
@@ -3178,35 +3250,44 @@
     height: 30px;
     font-size: 18px;
   }
+
   .wizardStepperHeader {
     padding: 24px 20px 16px;
   }
+
   .stepperLabel {
     display: none;
   }
+
   .stepperNode {
     width: 28px;
     height: 28px;
     font-size: 11px;
   }
+
   .stepperLine {
     top: 14px;
     left: calc(50% + 14px);
     right: calc(-50% + 14px);
   }
+
   .wizardStepBody {
     padding: 24px 20px;
   }
+
   .wizardStepTitle {
     font-size: 20px;
   }
+
   .typeGrid {
     grid-template-columns: 1fr;
     gap: 12px;
   }
+
   .typeOptionCard {
     padding: 14px;
   }
+
   .zoneSelectorGrid {
     grid-template-columns: 1fr;
     max-height: 200px;
@@ -3220,6 +3301,7 @@
   margin-bottom: 24px;
   gap: 6px;
 }
+
 .wizardErrorText {
   color: #dc2626;
   font-size: 13.5px;
@@ -3228,6 +3310,7 @@
   margin: 0;
   max-width: 320px;
 }
+
 .wizardManualLink {
   background: transparent;
   border: none;
@@ -3238,9 +3321,11 @@
   text-decoration: underline;
   padding: 0;
 }
+
 .wizardManualLink:hover {
   color: #25bce8;
 }
+
 .wizardVehicleFoundBadge {
   display: inline-flex;
   align-items: center;
@@ -3255,6 +3340,7 @@
   margin-bottom: 24px;
   width: 100%;
 }
+
 .wizardVehicleFoundBadge svg {
   width: 18px;
   height: 18px;
@@ -3325,16 +3411,24 @@
   .menuButtonActive span:nth-child(1) {
     transform: translateY(6px) rotate(45deg);
   }
+
   .menuButtonActive span:nth-child(2) {
     opacity: 0;
   }
+
   .menuButtonActive span:nth-child(3) {
     transform: translateY(-6px) rotate(-45deg);
   }
 }
 
 @keyframes mobileMenuSlide {
-  from { transform: translateY(-10px); opacity: 0; }
-  to { transform: translateY(0); opacity: 1; }
-}
+  from {
+    transform: translateY(-10px);
+    opacity: 0;
+  }
 
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}

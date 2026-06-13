@@ -81,7 +81,7 @@ export async function POST(request: Request) {
           price_data: {
             currency: "gbp",
             product_data: {
-              name: "CleanCityAir Service Fee",
+              name: "Airzone Pay Service Fee",
               description: "Secure payment gateway processing and registry fee",
             },
             unit_amount: serviceFeePence,

@@ -649,7 +649,7 @@ export default function Home() {
       return zone.class === "C" || zone.class === "D" || zone.class === "ULEZ";
     }
     if (filterTab === "hgv") {
-      return true; // All zones charge HGVs/Buses
+      return true;
     }
     return true;
   });
@@ -658,11 +658,11 @@ export default function Home() {
     <main className={styles.page}>
       <header className={styles.header}>
         <div className={styles.headerInner}>
-          <a className={styles.brand} href="#" aria-label="CleanCityAir home">
+          <a className={styles.brand} href="/" aria-label="Airzone Pay home">
             <span className={styles.logoMark}>
               <AirIcon />
             </span>
-            <span>CleanCityAir</span>
+            <span>Airzone Pay</span>
           </a>
 
           <nav className={styles.nav} aria-label="Primary navigation">
@@ -693,8 +693,8 @@ export default function Home() {
             <a href="#zones" onClick={() => setIsMobileMenuOpen(false)}>UK Zones</a>
             <a href="#highlights" onClick={() => setIsMobileMenuOpen(false)}>Highlights</a>
             <a href="#coverage" onClick={() => setIsMobileMenuOpen(false)}>Coverage</a>
-            <button 
-              className={styles.mobileMenuCta} 
+            <button
+              className={styles.mobileMenuCta}
               onClick={() => { setIsMobileMenuOpen(false); startCheckout(); }}
             >
               Get Started
@@ -708,11 +708,11 @@ export default function Home() {
           <div className={styles.heroContent}>
             <div className={styles.badge}>
               <SparkIcon />
-              <span>UK Clean Air Zones</span>
+              <span>UK Clean Air Zone Pay</span>
             </div>
 
             <h1 id="hero-title" className={styles.title}>
-              UK <span>Clean Air</span> online.
+              UK <span>Clean Air Zone Pay</span> online.
             </h1>
 
             <p className={styles.copy}>
@@ -776,7 +776,7 @@ export default function Home() {
               </button>
             )}
           </div>
-          
+
           <div className={styles.filterTabs}>
             <button
               className={`${styles.filterTab} ${filterTab === "all" ? styles.activeTab : ""}`}
@@ -934,7 +934,7 @@ export default function Home() {
                   {/* Vehicle standards */}
                   <div className={styles.modalSection}>
                     <h4 className={styles.modalSectionHeading}>Vehicle standards</h4>
-                    
+
                     <div className={styles.standardsRow}>
                       <div className={styles.standardCard}>
                         <h5 className={styles.standardCardTitle}>Diesel vehicles</h5>
@@ -942,7 +942,7 @@ export default function Home() {
                           Diesel cars, vans and motorcycles need to meet Euro 6 to travel through without a daily charge.
                         </p>
                       </div>
-                      
+
                       <div className={styles.standardCard}>
                         <h5 className={styles.standardCardTitle}>Petrol vehicles</h5>
                         <p className={styles.standardCardText}>
@@ -983,7 +983,7 @@ export default function Home() {
                       </defs>
                       <rect width="100%" height="100%" fill="url(#grid)" />
                       <circle cx="100" cy="100" r="80" fill="url(#glow)" />
-                      
+
                       <path d="M 20,40 Q 80,60 100,100 T 180,160" fill="none" stroke="rgba(255,255,255,0.12)" strokeWidth="2" />
                       <path d="M 180,20 Q 120,80 100,100 T 20,180" fill="none" stroke="rgba(255,255,255,0.12)" strokeWidth="2" />
                       <path d="M 100,20 L 100,180" fill="none" stroke="rgba(255,255,255,0.06)" strokeWidth="1" strokeDasharray="4 4" />
@@ -997,7 +997,7 @@ export default function Home() {
                         strokeDasharray="2 2"
                         className={styles.mapBoundaryPulse}
                       />
-                      
+
                       <text x="100" y="105" fill="#22b95a" fontSize="10" fontWeight="bold" textAnchor="middle" letterSpacing="0.5">
                         CAZ LIMITS
                       </text>
@@ -1011,7 +1011,7 @@ export default function Home() {
                       <span>Boundary area for {selectedZone.name}.</span>
                     </div>
                   </div>
-                  
+
                   <div className={styles.modalActions}>
                     <button
                       className={styles.modalCta}
@@ -1044,7 +1044,7 @@ export default function Home() {
             <p className={styles.eyebrow}>Process</p>
             <h2 id="journey-title" className={styles.journeyTitle}>Three taps. Done.</h2>
             <p className={styles.journeySubtitle}>Built around a phone-first journey.</p>
-            
+
             <div className={styles.stepsList}>
               {steps.map((step, idx) => (
                 <div
@@ -1079,7 +1079,7 @@ export default function Home() {
               <div className={styles.phoneBody}>
                 {/* Speaker & camera notch */}
                 <div className={styles.phoneNotch} />
-                
+
                 {/* Screen content */}
                 <div className={styles.phoneScreen}>
                   <div className={styles.phoneScreenHeader}>
@@ -1094,7 +1094,7 @@ export default function Home() {
 
                   <div className={styles.phoneAppContainer}>
                     <div className={styles.appHeader}>
-                      <span className={styles.appTitle}>CleanCityAir</span>
+                      <span className={styles.appTitle}>Airzone Pay</span>
                     </div>
 
                     {/* Step 1 Screen */}
@@ -1230,17 +1230,17 @@ export default function Home() {
         <div className={styles.footerInner}>
           <div className={styles.footerGrid}>
             <div className={styles.footerCol}>
-              <a className={styles.footerBrand} href="#" aria-label="CleanCityAir home">
+              <a className={styles.footerBrand} href="/" aria-label="Airzone Pay home">
                 <span className={styles.logoMark}>
                   <AirIcon />
                 </span>
-                <span>CleanCityAir</span>
+                <span>Airzone Pay</span>
               </a>
               <p className={styles.footerBrandDesc}>
                 Simplifying clean air payments for drivers across the UK. Fast checkouts, automatic compliance matching, and secure checkout processing.
               </p>
               <div className={styles.footerDisclaimer}>
-                Disclaimer: CleanCityAir is an independent portal facilitating daily fee payments. We are not affiliated with local city councils or any government agencies.
+                Disclaimer: Airzone Pay is an independent portal facilitating daily fee payments. We are not affiliated with local city councils or any government agencies.
               </div>
             </div>
 
@@ -1290,7 +1290,7 @@ export default function Home() {
 
           <div className={styles.footerBottom}>
             <p className={styles.footerCopyright}>
-              © {new Date().getFullYear()} CleanCityAir. All rights reserved.
+              © {new Date().getFullYear()} Airzone Pay. All rights reserved.
             </p>
             <div className={styles.secureBadge}>
               <ShieldIcon />
@@ -1351,7 +1351,7 @@ export default function Home() {
                     <div className={styles.wizardStepBody}>
                       <h3 className={styles.wizardStepTitle}>Find Vehicle</h3>
                       <p className={styles.wizardStepSubtitle}>Enter your vehicle registration number</p>
-                      
+
                       <div className={styles.wizardPlateInputContainer}>
                         <div className={styles.wizardPlateWrapper}>
                           <div className={styles.wizardPlateSideBand}>GB</div>

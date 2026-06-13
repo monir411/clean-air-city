@@ -9,11 +9,11 @@ export default function TermsPage() {
     <main className={homeStyles.page}>
       <header className={homeStyles.header}>
         <div className={homeStyles.headerInner}>
-          <a className={homeStyles.brand} href="/" aria-label="CleanCityAir home">
+          <a className={homeStyles.brand} href="/" aria-label="Airzone Pay home">
             <span className={homeStyles.logoMark}>
               <AirIcon />
             </span>
-            <span>CleanCityAir</span>
+            <span>Airzone Pay</span>
           </a>
 
           <nav className={homeStyles.nav} aria-label="Primary navigation">
@@ -164,7 +164,7 @@ export default function TermsPage() {
           <div className={termsStyles.termsSection}>
             <h2 className={termsStyles.termsSectionHeading}>Clean Air Zone (CAZ) charge</h2>
             <p className={termsStyles.termsText}>
-              This site is not gov.uk and is in no way connected to gov.uk. CleanCityAir lets you pay the Clean Air Zone (CAZ) charge through a streamlined mobile-first journey. A £5.00 service fee is added on top of the charge collected by gov.uk for the equivalent service. We exclude all liability for orders submitted with an incorrect registration plate, incorrect travel dates, orders covering days with no gov.uk charge, or where the vehicle is exempt from any such gov.uk charge. You alone are responsible for providing accurate information and verifying whether a gov.uk charge actually applies.
+              This site is not gov.uk and is in no way connected to gov.uk. Airzone Pay lets you pay the Clean Air Zone (CAZ) charge through a streamlined mobile-first journey. A £5.00 service fee is added on top of the charge collected by gov.uk for the equivalent service. We exclude all liability for orders submitted with an incorrect registration plate, incorrect travel dates, orders covering days with no gov.uk charge, or where the vehicle is exempt from any such gov.uk charge. You alone are responsible for providing accurate information and verifying whether a gov.uk charge actually applies.
             </p>
             <p className={termsStyles.termsText}>
               It has been clearly stated within these Terms and during the order journey that we are not gov.uk and have no affiliation with gov.uk. If you&apos;d prefer not to use this site, you can pay directly via gov.uk at: <a href="https://www.gov.uk/clean-air-zones" target="_blank" rel="noopener noreferrer">https://www.gov.uk/clean-air-zones</a>.
@@ -201,17 +201,17 @@ export default function TermsPage() {
         <div className={homeStyles.footerInner}>
           <div className={homeStyles.footerGrid}>
             <div className={homeStyles.footerCol}>
-              <a className={homeStyles.footerBrand} href="#" aria-label="CleanCityAir home">
+              <a className={homeStyles.footerBrand} href="#" aria-label="Airzone Pay home">
                 <span className={homeStyles.logoMark}>
                   <AirIcon />
                 </span>
-                <span>CleanCityAir</span>
+                <span>Airzone Pay</span>
               </a>
               <p className={homeStyles.footerBrandDesc}>
                 Simplifying clean air payments for drivers across the UK. Fast checkouts, automatic compliance matching, and secure checkout processing.
               </p>
               <div className={homeStyles.footerDisclaimer}>
-                Disclaimer: CleanCityAir is an independent portal facilitating daily fee payments. We are not affiliated with local city councils or any government agencies.
+                Disclaimer: Airzone Pay is an independent portal facilitating daily fee payments. We are not affiliated with local city councils or any government agencies.
               </div>
             </div>
 
@@ -261,7 +261,7 @@ export default function TermsPage() {
 
           <div className={homeStyles.footerBottom}>
             <p className={homeStyles.footerCopyright}>
-              © {new Date().getFullYear()} CleanCityAir. All rights reserved.
+              © {new Date().getFullYear()} Airzone Pay. All rights reserved.
             </p>
             <div className={homeStyles.secureBadge}>
               <ShieldIcon />

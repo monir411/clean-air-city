@@ -9,11 +9,11 @@ export default function PrivacyPage() {
     <main className={homeStyles.page}>
       <header className={homeStyles.header}>
         <div className={homeStyles.headerInner}>
-          <a className={homeStyles.brand} href="/" aria-label="CleanCityAir home">
+          <a className={homeStyles.brand} href="/" aria-label="Airzone Pay home">
             <span className={homeStyles.logoMark}>
               <AirIcon />
             </span>
-            <span>CleanCityAir</span>
+            <span>Airzone Pay</span>
           </a>
 
           <nav className={homeStyles.nav} aria-label="Primary navigation">
@@ -38,7 +38,7 @@ export default function PrivacyPage() {
           <div className={termsStyles.termsSection}>
             <h2 className={termsStyles.termsSectionHeading}>1. What we collect</h2>
             <p className={termsStyles.termsText}>
-              When you use the CleanCityAir checker we may handle:
+              When you use the Airzone Pay checker we may handle:
             </p>
             <ul className={termsStyles.termsText} style={{ paddingLeft: "20px", marginBottom: "18px" }}>
               <li style={{ marginBottom: "8px" }}>Number plates (queried live, never retained)</li>
@@ -115,17 +115,17 @@ export default function PrivacyPage() {
         <div className={homeStyles.footerInner}>
           <div className={homeStyles.footerGrid}>
             <div className={homeStyles.footerCol}>
-              <a className={homeStyles.footerBrand} href="#" aria-label="CleanCityAir home">
+              <a className={homeStyles.footerBrand} href="#" aria-label="Airzone Pay home">
                 <span className={homeStyles.logoMark}>
                   <AirIcon />
                 </span>
-                <span>CleanCityAir</span>
+                <span>Airzone Pay</span>
               </a>
               <p className={homeStyles.footerBrandDesc}>
                 Simplifying clean air payments for drivers across the UK. Fast checkouts, automatic compliance matching, and secure checkout processing.
               </p>
               <div className={homeStyles.footerDisclaimer}>
-                Disclaimer: CleanCityAir is an independent portal facilitating daily fee payments. We are not affiliated with local city councils or any government agencies.
+                Disclaimer: Airzone Pay is an independent portal facilitating daily fee payments. We are not affiliated with local city councils or any government agencies.
               </div>
             </div>
 
@@ -175,7 +175,7 @@ export default function PrivacyPage() {
 
           <div className={homeStyles.footerBottom}>
             <p className={homeStyles.footerCopyright}>
-              © {new Date().getFullYear()} CleanCityAir. All rights reserved.
+              © {new Date().getFullYear()} Airzone Pay. All rights reserved.
             </p>
             <div className={homeStyles.secureBadge}>
               <ShieldIcon />

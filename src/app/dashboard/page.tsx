@@ -131,7 +131,7 @@ export default function Dashboard() {
     const url = URL.createObjectURL(blob);
     const link = document.createElement("a");
     link.href = url;
-    link.setAttribute("download", `CleanCityAir_Checkouts_${new Date().toISOString().split("T")[0]}.csv`);
+    link.setAttribute("download", `Airzone_Pay_Checkouts_${new Date().toISOString().split("T")[0]}.csv`);
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);
@@ -369,7 +369,7 @@ export default function Dashboard() {
         <div className={styles.loginCard}>
           <div className={styles.loginHeader}>
             <div className={styles.logoMark}>CCA</div>
-            <h3>CleanCityAir</h3>
+            <h3>Airzone Pay</h3>
             <p>Enter administrator credentials to manage platform</p>
           </div>
 
@@ -423,7 +423,7 @@ export default function Dashboard() {
           </button>
           <div className={styles.logoMark}>CCA</div>
           <div>
-            <h1>CleanCityAir Dashboard</h1>
+            <h1>Airzone Pay Dashboard</h1>
             <p>Database & Checkout Administration</p>
           </div>
         </div>

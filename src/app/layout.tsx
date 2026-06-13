@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "CleanCityAir",
+  title: "Airzone Pay",
   description: "Pay UK Clean Air Zone daily fees online.",
 };
 
